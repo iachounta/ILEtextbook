@@ -1,3 +1,8 @@
+---
+output:
+  pdf_document: default
+  html_document: default
+---
 # Student Modeling {#studentmodels}
 
 Going back to the definition of Intelligent Learning Environments (see Chapter \@ref(learningtheories)) and Intelligent Tutoring Systems (see Chapter \@ref(its)), it is evident that in order to provide personalized support tailored to the learners' individual needs, one needs to maintain an accurate and up-to-date representation of individual students. And, one may ask: "*How?*"
@@ -25,21 +30,19 @@ In reality, an empirical learning curve (that is, the average correct responses 
 knitr::include_graphics("./images/empiricallearningcurve.png")
 ```
 
-To operationalize mastery learning and learning curves in the context of student models and intelligent tutoring systems, the predicted learning curve is used instead since it is easier to calucate but also much smoother. To compute the predicted learning curve, typically an item-response theory (IRT) model is used (either the Additive Factor Model (AFM) or one of the same family). This model predicts how a student will perform for each skill on each learning opportunity. The predicted learning curve practically shows the average predicted error of a skill (y-axis) over each of the learning opportunities (x-axis) (see Figure \@ref(fig:predictedlearningcurve)). 
+The learning curve embodies the idea of *Mastery Learning*: that is, [add definition and reference here]
 
-Precicted learning curves may reveal the following [@cen2007over]: 
-1.    How much practice a student needs to master a skill; Ideally, a predicted learning curve should start high and end high (why?)
-2.    What is the optimal set of skills to match the learners' needs; as before, a predicted learning curve should start high and end high (why?)
+## Categorization of Student Models
+### Programmed Student Models
+In Chapter \@ref(its), we talked about Pressey's "teaching machine". The teaching machine was following the behaviorism paradigm of "drill and practice", that is, keep practicing a skill until you master it. The teaching machine did not allow students to move on to the next question, until they got the current one correctly. 
+Following, Skinner formulated the paradigm of linear programming instruction according to which the teaching machine aimed to provide a sequence of tasks that a student who had done their homework could complete succesfully without errors. This implies that the sequence would be appropriate for every student, leaving no room for personalization or adaptation. In order to address this issue, branched programming proposes the formulation of multiple solution paths for a task that a student can take when solving an exercise. In this way, some level of individualized instruction is offered while still maintaining the simplicity of execution. Example-tracing tutors are one of the most well-known implementations of programmed student models.
 
-```{r predictedlearningcurve, out.width="10cm", fig.cap="The predicted learning curve shows a precise prediction of students' success rate at each learning opportunity", echo=FALSE, message=FALSE, warning=FALSE}
-knitr::include_graphics("./images/predictedlearningcurve.png")
-```
 
-## Overlay Student Models
-Student models that track student's knowledge as subset of the expert/system's knowledge of domain (domain model) are called Overlay Student Models. These models may be *perceived* annotated versions of the knowledge representations used by domain models that asssess learners' knowledge. Overlay student models track some pedagogically relevant measurement as a function of the overlay type (for example, skills, facts, or concepts). Here we will discuss two kinds of overlay models: item-response theory models and model-tracing models [@pavlik2013tutoring].
+### Overlay Student Models
+Student models that track student's knowledge as subset of the expert/system's knowledge of domain (domain model) are called Overlay Student Models. These models may be *perceived* annotated versions of the knowledge representations used by domain models that asssess learners' knowledge. Overlay student models track some pedagogically relevant measurement as a function of the overlay type (for example, skills, facts, or concepts) [@pavlik2013tutoring] and use some computational method to assess whether a student has learned the predefined skills, facts or concepts.
 
 ### Item-Response Theory Models
-The Item-Response Theory (IRT) (or else, latent response theory) premise is to calculate the probability of a correct response to an item as a mathematical function of person and item parameters. In practice IRT aims to explain the relationship between latent traits (unobservable characteristics or attributes) and their manifestations (observed outcomes, responses or performance). To do so, one should establish a link between the properties of items on an instrument (this can be a knowledge questionnaire), learners' responding to the items of the questionnaire and the underlying trait being measured (that is, learning). IRT models typically use a structure called Q-matrix to represent the relationship between instrument items' and learners' responses.
+The Item-Response Theory (IRT) (or else rule space student models) premise is to calculate the probability of a correct response to an item as a mathematical function of person and item parameters. In practice IRT aims to explain the relationship between latent traits (unobservable characteristics or attributes) and their manifestations (observed outcomes, responses or performance). To do so, one should establish a link between the properties of items on an instrument (this can be a knowledge questionnaire), learners' responding to the items of the questionnaire and the underlying trait being measured (that is, learning). IRT models typically use a structure called Q-matrix to represent the relationship between instrument items' and learners' responses.
 
 Three typical IRT models are the Additive Factors Model (AFM), the Performance Factors Model (PFM) and the Instructional Factors Model (IFM). Briefly:
 
@@ -57,6 +60,35 @@ One of the most well-know modeling approaches for implementing model-tracing mod
 -   P(will learn): the probability that the student will learn a skill on the next practice opportunity.
 -   P(slip): the probability that the student will answer incorrectly despite knowing a skill.
 -   P(guess): the probability that the student will answer correctly despite not knowing a skill.
+
+### Constraint-based Models
+This category of models aims to teach the main learning objective (or else, domain principle) to the student without tracing or addressing potential misconceptions. To do so, the domain knowledge is represented as a set of constraints. Each constraint is formulated as a declarative statement consisting of a relevance condition and a satisfaction condition.  
+
+a set of constraints representing the basic domain. 
+Each constraint is a declarative statement composed of a relevance condition (R) and a satisfaction condition (S). In order for the student's solution to be correct, the relevant and satisfaction conditions should be confirmed. [@pavlik2013tutoring] gives a great example inspired by the cooking learning domain. I will reuse their example as follows:  
+
+Example: 
+
+“when making French fries, the oil must be hot before potatoes are added.” 
+The relevance condition of this constraint specifies the task (making French
+fries) and the current state of the solution (the student has put potatoes into the pan). 
+The satisfaction condition then specifies that the temperature of the oil must be within the appropriate range. 
+This constraint will be violated by various incorrect actions (like there is no oil in the pan, the oil is too hot or
+too cold, etc). However, the tutor only needs to teach the domain principle (the required temperature of
+the oil) to the student, rather than having to identify the exact misconception that caused the mistake.
+
+
+## Predicted Learning Curve
+To operationalize mastery learning and learning curves in the context of overlay student models and intelligent tutoring systems, the predicted learning curve is used instead since it is easier to calucate but also much smoother. To compute the predicted learning curve, typically a performance prediction student model (such as an item-response theory (IRT) model) is used. This model predicts how a student will perform for each skill on each learning opportunity. The predicted learning curve practically shows the average predicted error of a skill (y-axis) over each of the learning opportunities (x-axis) (see Figure \@ref(fig:predictedlearningcurve)). 
+
+Precicted learning curves may reveal the following [@cen2007over]: 
+1.    How much practice a student needs to master a skill; Ideally, a predicted learning curve should start high and end high (why?)
+2.    What is the optimal set of skills to match the learners' needs; as before, a predicted learning curve should start high and end high (why?)
+
+```{r predictedlearningcurve, out.width="10cm", fig.cap="The predicted learning curve shows a precise prediction of students' success rate at each learning opportunity", echo=FALSE, message=FALSE, warning=FALSE}
+knitr::include_graphics("./images/predictedlearningcurve.png")
+```
+
 
 ## Questions for Chapter \@ref(studentmodels)
 
