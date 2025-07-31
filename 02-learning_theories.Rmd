@@ -1,11 +1,19 @@
+---
+output:
+  pdf_document: default
+  html_document: default
+---
 # Learning Theories and Technologies {#learningtheories}
 ## How do people learn?
 Theories of learning (or, learning theories) aim to describe how people **learn**. According to [@gross2012psychology], learning can be described as the process of acquiring new understanding, knowledge, behaviors, skills, values, attitudes, and preferences. Once we have established a basic understanding of how people learn, then we can move forward to explain why certain interventions work better than others and to develop strategies for enhancing learning. That is, support people to learn **more**, **faster**, or **easier**.
 
-For the purpose of this lecture, we will go briefly over four major learning theories: a) behaviourism, b) cognitivism, c) constructivism, and d) social constructivism.
+For the purpose of this lecture, we will go briefly over four major learning theories: a) behaviourism, b) cognitivism, c) constructivism, and d) social constructivism (see Lecture slide reference \@ref(fig:learninghappens)).
+```{r learninghappens, out.width = "500cm", out.height= "400cm", fig.cap="Lecture slide reference: How Learning Happens", echo=FALSE, message=FALSE, warning=FALSE}
+knitr::include_graphics("./images/slidereferences/S2.1.pdf")
+```
 
 ### Behaviourism{#behaviorism}
-Behaviourists (for example, [Ivan Pavlov](https://en.wikipedia.org/wiki/Ivan_Pavlov) and [B. F. Skinner](https://en.wikipedia.org/wiki/B._F._Skinner)) argued that the brain is a **black box**: one cannot document or study what's going inside the brain, but we can only gain insights about the brain's processes by observing the **subject's** behaviour. According to behaviourists, behaviour is the result of stimulus–response and, as such, behaviourism is primarily concerned with observable behavior. Here, we use the word **subject** because behaviourists did not limit their work in studing humans, but also animals.
+Behaviourists (for example, [Ivan Pavlov](https://en.wikipedia.org/wiki/Ivan_Pavlov) and [B. F. Skinner](https://en.wikipedia.org/wiki/B._F._Skinner)) argued that the brain is a **black box**: one cannot document or study what's going inside the brain, but we can only gain insights about the brain's processes by observing the **subject's** behaviour (see Lecture slide reference \@ref(fig:behaviourism)). According to behaviourists, behaviour is the result of stimulus–response and, as such, behaviourism is primarily concerned with observable behavior. Here, we use the word **subject** because behaviourists did not limit their work in studing humans, but also animals.
 
 For example, Pavlov is famous for his experiments on dogs to establish [classical conditioning](https://en.wikipedia.org/wiki/Classical_conditioning#:~:text=Pavlov%20called%20the%20dogs'%20anticipatory,in%20response%20to%20the%20stimulus.): Every time he was feeding the dog, he would ring a bell and the dog salivated at the sight of food. After some time, Pavlov removed the reward (food) from the experiment and he was only ringing the bell. What he saw was that the dogs would start salivating when he rang the bell even when food was not present. In Pavlov's experiment of classical conditioning, or learning through association, two stimuli (ringing the bell and giving food) are linked together to produce a new learned response in a subject (salivating). 
 
@@ -14,8 +22,11 @@ By positive reinforcement, we mean strengthening a behaviour by providing reward
 By negative reinforcement, we mean strengthening a behaviour by terminating an unpleasant state. For example, when we reward a child who has finished their homework by taking away the task of washing the dishes.
 By punishment, we practically mean the opposite of reinforcement. Punishment indeed aims to weaken or eliminate a behaviour. For example, when we punish a child who has NOT finished their homework by not allowing them to go out and play with friends.
 
+```{r behaviourism, out.width = "500cm", out.height= "400cm", fig.cap="Lecture slide reference: Behaviour is the result of stimulus–response and, as such, behaviourism is primarily concerned with observable behavior", echo=FALSE, message=FALSE, warning=FALSE}
+knitr::include_graphics("./images/slidereferences/S2.1.1.pdf")
+```
 ### Constructivism
-Constructivism proposes that people learn by constructing knowledge and making sense as they interact with their environment. Learning, according to constructivism, occurs when knowledge is constructed by the individual as a result of their experiences in the world. The core concept of constructivism is that knowledge is constructed as learners build new knowledge on the basis of what they have already learned. This definition consequently means that a) learning should be active; b) teaching can be defined as creating opportunities for learning.
+Constructivism proposes that people learn by constructing knowledge and making sense as they interact with their environment (see Lecture slide reference \@ref(fig:constructivism)). Learning, according to constructivism, occurs when knowledge is constructed by the individual as a result of their experiences in the world. The core concept of constructivism is that knowledge is constructed as learners build new knowledge on the basis of what they have already learned. This definition consequently means that a) learning should be active; b) teaching can be defined as creating opportunities for learning.
 
 [Jean Piaget](https://en.wikipedia.org/wiki/Jean_Piaget), a Swiss psychologists and prominent figure of constructivism, described how people construct knowledge from their interaction with the environment using the concepts of assimilation, and accommodation. 
 
@@ -30,13 +41,15 @@ Piaget also proposed that the cognitive development of humans involves 4 stages 
 
 The stages cannot switch, and they always take place int the same, set order. No phase can be skipped. Each Stage is based on the previous one, an expansion of the previous one.
 
-```{r piagetstages, out.width = "13cm", fig.cap="Piaget's four stages of cognitive development", echo=FALSE, message=FALSE, warning=FALSE}
+```{r piagetstages, out.width = "500cm", fig.cap="Piaget's four stages of cognitive development", echo=FALSE, message=FALSE, warning=FALSE}
 knitr::include_graphics("./images/piaget-stages.png")
 ```
 
-
+```{r constructivism, out.width = "500cm", out.height= "400cm", fig.cap="Lecture slide reference: Constructivism proposes that people learn by constructing knowledge and making sense as they interact with their environment", echo=FALSE, message=FALSE, warning=FALSE}
+knitr::include_graphics("./images/slidereferences/S2.1.2.pdf")
+```
 ### Social Constructivism
-Social constructivism builds on the premise of constructivism but advocates that learning is dependent on socio-cultural influences. Therefore, it is through interaction and exercise of communication that people learn. In other words, as opposed to constructivism that focuses on the individual learner, social constructivism explores the role of the social context in which learning takes place and argues that interaction between learners influences learning outcomes.
+Social constructivism builds on the premise of constructivism but advocates that learning is dependent on socio-cultural influences (see Lecture slide reference \@ref(fig:socialconstructivism)). Therefore, it is through interaction and exercise of communication that people learn. In other words, as opposed to constructivism that focuses on the individual learner, social constructivism explores the role of the social context in which learning takes place and argues that interaction between learners influences learning outcomes.
 Consequently, social constructivism posits that we don't only learn through interaction with constructs but also from interacting with other humans within a social context. Consequently:
 -   Culture plays a big part in learning
 -   Cognitive functions are products of social interaction
@@ -50,19 +63,21 @@ Consequently, social constructivism posits that we don't only learn through inte
 -   the learner may be in a state that they do not require the help of a knowledgeable other in order to learn. They can simply achieve the learning task on their own;
 -   the learner may be in a state that they cannot achieve the learning task no matter how much help they receive;
 
-```{r zpd, out.width = "13cm", fig.cap="A graphic interpretation of the Zone of Proximal Development", echo=FALSE, message=FALSE, warning=FALSE}
+```{r zpd, out.width = "500cm", fig.cap="A graphic interpretation of the Zone of Proximal Development", echo=FALSE, message=FALSE, warning=FALSE}
 knitr::include_graphics("./images/zpd.jpg")
 ```
 
+```{r socialconstructivism, out.width = "500cm", out.height= "400cm", fig.cap="Lecture slide reference: Learning is dependent on socio-cultural influences", echo=FALSE, message=FALSE, warning=FALSE}
+knitr::include_graphics("./images/slidereferences/S2.1.3.pdf")
+```
 ### Cognitivism
-Contrary to the behaviourists, cognitivists argued that observable behaviors (see \@ref(behaviorism)) are not sufficient to describe learning because the internal thought processes are also part of learning. On top of that, cognitivists posit that one can tell what happens in the human brain! 
-observable behaviors are not sufficient to describe learning because the internal thought processes are also part of learning.
+Contrary to the behaviourists, cognitivists argued that observable behaviors (see \@ref(behaviorism)) are not sufficient to describe learning because the internal thought processes are also part of learning. On top of that, cognitivists posit that one can tell what happens in the human brain (see Lecture slide reference \@ref(fig:cognitivism))!
 
 In short, cognitivism is a learning theory that focuses on how information is received, organized, stored and retrieved by the mind. It uses the mind as an information processor. Or else, the human brain can be represented as a computer. Learners are actively involved in the way they process information. If we wants to improve and promote learning, then we should focus on developing knowledge, memory, thinking, and problem solving skills. Knowledge is viewed as symbolic mental constructs, or **schemata** (or else, representations). When learners' schemata change, learning takes place.
 
 One of the most prominent representations of the human brain as a computer is portrayed in the Multi-store Model [@atkinson1968human] (see Figure \@ref(fig:multistoremodel)). According to this model, human memory consists of three separate memory stores connected a linear sequence: the sensory memory, the short-term memory and the long-term memory. Learning happens as information is transferred between these stores, from the human sensors (for example, eyes and ears) until it is successfully stored in the long term memory. 
 
-```{r multistoremodel, out.width = "10cm", fig.cap="A simplified representation of human memory according to the Multi-store Model", echo=FALSE, message=FALSE, warning=FALSE}
+```{r multistoremodel, out.width = "500cm", fig.cap="A simplified representation of human memory according to the Multi-store Model  [@atkinson1968human]", echo=FALSE, message=FALSE, warning=FALSE}
 knitr::include_graphics("./images/multistoremodel.png")
 ```
 Regarding the capacity of human memory, Sweller [@sweller1994cognitive] discussed the Cognitive Load Theory and explained how limitations of human memory can have a negative impact on learning. Specifically, Sweller argued that our working memory can hold a small amount of information at one time. Therefore, teaching should aim at avoiding overloading working memory if we want to support learning.
@@ -79,6 +94,10 @@ In 1997, Richard Mayer set the foundations of the Cognitive Theory of Multimedia
 
 In other words, people learn better when content is limited to the combination words + pictures. Combinations of pictures, words, sounds should be excluded. Also, people learn better when content is limited to combinations of narration + graphics rather than animation + text. Finally, graphics and narration work better than graphics + narration + text.
 
+```{r cognitivism, out.width = "500cm", out.height= "400cm", fig.cap="Lecture slide reference: Cognitivists argue that one can tell what happens in the human brain", echo=FALSE, message=FALSE, warning=FALSE}
+knitr::include_graphics("./images/slidereferences/S2.1.4.pdf")
+```
+
 ## Educational technology and educational technologies
 
 A lot of discussion has been going on lately about educational technology, and educational (or, learning) technologies. **Educational technology** is the research field that studies learners, their materials, tools and their environment.
@@ -86,7 +105,7 @@ A lot of discussion has been going on lately about educational technology, and e
 
 Technology can be classified in two dimensions: Time and Space (Same Time/Space, Different Time/Space). The two dimensions refer to the physical presence of the learner and the instructor. For example, if the learner is at their home in Greece and the instructor is at their home in Germany but they both participate in the lecture via zoom at the same time, this would be classified as Same Time/Different Space.
 This classification (see also Figure \@ref(fig:timespacematrix)) is known as *time-space matrix* [@johansen1988groupware]
-```{r timespacematrix, out.width = "13cm", fig.cap="The time-space classification matrix for Groupware Technologies according to Johansen[@johansen1988groupware]", echo=FALSE, message=FALSE, warning=FALSE}
+```{r timespacematrix, out.width = "500cm", fig.cap="The time-space classification matrix for Groupware Technologies according to Johansen[@johansen1988groupware]", echo=FALSE, message=FALSE, warning=FALSE}
 knitr::include_graphics("./images/time-space.png")
 ```
 
@@ -98,15 +117,19 @@ Another classification scheme that focuses on educational technologies is the Me
 
 
 ## Educational Technologies and Learning Theories
-Learning Theories are reflected in the design and implementation of Educational Technologies. Here, we provide a few examples:
+Learning Theories are reflected in the design and implementation of Educational Technologies. Here, we provide a few examples (see Lecture slide reference \@ref(fig:edtechexamples)):
 
 -   Educational platforms that implement Game and Gamification elements, such as prizes and badges, are following the principles of Operand Conditioning (Behaviorism).
 -   Similarly, classroom management tools that operate on the principle of positive and negative reinforcement.
 -   Intelligent Tutoring Systems that adapt content and instruction based on a knowledge representation are designed on the principles of Cognitivism.
 -   Learning Management Systems and tools for authoring learning content that present information in various formats(slides, videos, text) often follow the principles of the cognitive theory of multimedia learning.
 
+```{r edtechexamples, out.width = "500cm", out.height= "400cm", fig.cap="Lecture slide reference: Learning Theories are reflected in the design and implementation of Educational Technologies", echo=FALSE, message=FALSE, warning=FALSE}
+knitr::include_graphics("./images/slidereferences/S2.1.5.pdf")
+```
+
 ## Intelligent Learning Environments
-The term "Intelligent Learning Environents" refers to learning environments (or else, educational technologies) that facilitate and promote human-centered learning, that is placing the learner at the center of the learning process. These aspects are demonstrated in the following definitions of Intelligent Learning Environments:
+The term "Intelligent Learning Environents" refers to learning environments (or else, educational technologies) that facilitate and promote human-centered learning, that is placing the learner at the center of the learning process (see Lecture slide reference \@ref(fig:iledefinition)). These aspects are demonstrated in the following definitions of Intelligent Learning Environments:
 -    "...a category of educational software in which the learner is `put' into a problem solving situation." [@dillenbourg1994intelligent] 
 
 -    "...a learning environment that allows for student-driven learning" [@kay1997learner]
@@ -114,8 +137,10 @@ The term "Intelligent Learning Environents" refers to learning environments (or 
 Taking into account the above, Manolis Mavrikis and Wayne Holmes provided the following overarching definition for modern, intelligent learning environments: 
 "*[intelligent learning environments is] a broad category of digital educational interactive applications equipped with features that enable the provision of personalized, adaptive support to students*" [@mavrikis2019intelligent]
 
-
-## Questions for Chapter \@ref(learningtheories)
+```{r iledefinition, out.width = "500cm", out.height= "400cm", fig.cap="Lecture slide reference: Learning Theories are reflected in the design and implementation of Educational Technologies", echo=FALSE, message=FALSE, warning=FALSE}
+knitr::include_graphics("./images/slidereferences/S2.1.6.pdf")
+```
+## Questions for Chapter 2
 1.    The quadratic model of time and space is a popular classification scheme for categorizing educational technology. Please describe and explain the model and provide examples for the four areas of the quadrant. 
 2.    What is the difference between behaviorism and cognitivism?
 3.    Please explain the difference between constructivism and social constructivism.

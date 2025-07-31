@@ -1,6 +1,7 @@
 book_filename: "ILE"
 output_dir: "docs"
 cover-image: "images/ILE.png"
+output: pdf_document
 language:
   ui:
     chapter_name: "Chapter "

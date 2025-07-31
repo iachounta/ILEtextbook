@@ -1,29 +1,32 @@
 --- 
 title: "Intelligent Learning Environments"
-subtitle: "Course Textbook"
 author: "Irene-Angelica Chounta"
-date: "`r Sys.Date()`"
+date: '2025'
+output:
+  pdf_document: 
+    toc: true
+    number_sections: true
+  html_document: default
+  word_document: default
 site: bookdown::bookdown_site
-output: bookdown::gitbook
+subtitle: Course Textbook
 documentclass: book
-bibliography: [book.bib, packages.bib]
+bibliography:
+- book.bib
+- packages.bib
 biblio-style: apalike
-link-citations: yes
-cover-image: "images/ILE.png"
+link-citations: true
+cover-image: images/ILE.png
 github-repo: https://github.com/iachounta/ILEtextbook/
-description: "Textbook for the course Intelligent Learning Environments - Academic Year 2024-2025"
-
-
-#usefule commands
-#bookdown::render_book("index.Rmd", "bookdown::pdf_book")
-#bookdown::render_book("index.Rmd")
+description: "Textbook for the course Intelligent Learning Environments - Academic
+  Year 2025-2026"
 ---
 
 # Preface{-}
 
 This resource aims to serve as "*classroom notes*" for the course "Intelligent Learning Environments". It does not aim to substitute other learning materials distributed during the lecture or to replace the in-person lectures. Also, this resource is **by no means** complete or exhaustive. It was put together while taking notes throughout the semester and it is meant to be updated every year.
 
-As such, I would like to acknkowledge and thank the students who shared their own notes over time, and who provided triggers for putting everything together with their emails, questions, and suggestions.
+As such, I would like to acknowledge and thank the students who shared their own notes over time, and who provided triggers for putting everything together with their emails, questions, and suggestions.
 
 Note: Please don't hesitate to send me feedback for improvements.
 

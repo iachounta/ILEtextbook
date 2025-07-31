@@ -7,60 +7,101 @@ output:
 
 Going back to the definition of Intelligent Learning Environments (see Chapter \@ref(learningtheories)) and Intelligent Tutoring Systems (see Chapter \@ref(its)), it is evident that in order to provide personalized support tailored to the learners' individual needs, one needs to maintain an accurate and up-to-date representation of individual students. And, one may ask: "*How?*"
 
-When discussing about the architecture of Intelligent Tutoring Systems (Chapter \@ref(its)), we talked about a fundamental compontent: **the student model** and we described it as containing knowledge about the students: their cognitive and affective states, and their progress as they learn. Peter Brusilovsky provided the following definition for student models:
+When discussing about the architecture of Intelligent Tutoring Systems (Chapter \@ref(its)), we talked about a fundamental compontent: **the student model** and we described it as containing knowledge about the students: their cognitive and affective states, and their progress as they learn. Peter Brusilovsky provided the following definition for student models (see Lecture slide reference \@ref(fig:stmodelsdef)):
 
-"*A student model is a representation within the architecture of an intelligent learning environment (ILE) of a student's understanding of material being taught*" [@brusilovsky1994student]
+"*A student model is a representation within the architecture of an intelligent learning environment (ILE) of a student's understanding of material being taught*" [@brusilovsky1994student].
 
-## Learning Curve and Predicted Learning Curve
-An old saying states that "practice makes better" and another one says that "repetition is the mother of learning". From our own experience, we can attest that learning happens as humans practice over time. This idea is depicted by the concept of the Learning Curve (see Figure \@ref(fig:learningcurve)). Practically, this curve shows that the more a human practices a skill or a piece of knowledge, the more they learn. 
+```{r stmodelsdef, out.width = "500cm", out.height= "400cm", fig.cap="The definition of a student model according to [@brusilovsky1994student]", echo=FALSE, message=FALSE, warning=FALSE}
+knitr::include_graphics("./images/slidereferences/S4.pdf")
+```
 
-```{r learningcurve, out.width ="10cm", fig.cap="An ideal learning curve that demonstrates the relationship between experience and learning", echo=FALSE, message=FALSE, warning=FALSE}
+## Mastery Learning, and Learning Curves
+An old saying states that "practice makes better" and another one says that "repetition is the mother of learning". From our own experience, we can attest that learning happens as humans practice over time. This idea is depicted by the concept of the Learning Curve (see Figure \@ref(fig:learningcurve)). Practically, this curve shows that the more a human practices a skill or a piece of knowledge, the more they learn. Thus, the learning curve is commonly represented as a graph showing the relationship between learning effort (time, experience, or attempts) and performance or mastery. Learning curves generally follow a power law which is, in principle, ubiquitous over learning tasks [@ritter2001learning]. This means that learning with practice appears to follow a similar pattern regardless the task (see Lecture slide reference \@ref(fig:learningcurve)). 
+
+However, one can identify several types of curves that can reflect aspects of learning, such as:
+
+- A *steep learning curve* suggests that the learner achieves a rapid increase in skill level over a short time. In everyday life, people typically use the term to indicate difficulty to learn. However, one should keep in mind that the curve's steepness reflects the rate of learning, and not necessarily the difficulty.
+- A *shallow learning curve* indicates that progress is slow and, thereforem learning takes more time or effort. In that case, mastery is achieved gradually.
+- An *S-Curve (Sigmoid)* is the most typical curve in skill acquisition. Typically, learning starts with slow progress, speeds up as the learner gains experience, and plateaus as mastery is approached.
+
+
+```{r learningcurve, out.width ="500cm", fig.cap="An ideal learning curve that demonstrates the relationship between experience and learning", echo=FALSE, message=FALSE, warning=FALSE}
 knitr::include_graphics("./images/learningcurve.png")
 ```
 
 Figure \@ref(fig:learningcurve) shows an ideal curve and Figure \@ref(fig:learningcurvestages) shows different stages of the learning process, as they can be traced on a learning curve. 
 
-```{r learningcurvestages, out.width ="10cm", fig.cap="The different stages of the learning process as depicted on an ideal learning curve that demonstrates the relationship between time and learning", echo=FALSE, message=FALSE, warning=FALSE}
+```{r learningcurvestages, out.width ="500cm", fig.cap="The different stages of the learning process as depicted on an ideal learning curve that demonstrates the relationship between time and learning", echo=FALSE, message=FALSE, warning=FALSE}
 knitr::include_graphics("./images/learningcurvestages.png")
 ```
 
 In reality, an empirical learning curve (that is, the average correct responses for a skill over each learning opportunity) as calculated by data is not as smooth as the ideal learning curve (see Figure \@ref(fig:empiricallearningcurve). This may happen due to recording errors, but also to the complicated nature of learning (such as forgetting or slipping). 
 
-```{r empiricallearningcurve, out.width="10cm", fig.cap="The different stages of the learning process as depicted on a more realistic learning curve", echo=FALSE, message=FALSE, warning=FALSE}
+```{r empiricallearningcurve, out.width="500cm", fig.cap="The different stages of the learning process as depicted on a more realistic learning curve", echo=FALSE, message=FALSE, warning=FALSE}
 knitr::include_graphics("./images/empiricallearningcurve.png")
 ```
 
-The learning curve embodies the idea of *Mastery Learning*: that is, [add definition and reference here]
+The learning curve embodies the idea of *Mastery Learning* (an instructional strategy proposed by Benjamin Bloom, [@Akpan_2020]): that is, most learners can master a subject with sufficient time and support. The function of support involves aspects such as identifying learning gaps, providing formative feedback, and allowing students to progress at their own pace until mastery is achieved. The student is, thus, able to achieve a deep understanding and proficiency in a specific skill or knowledge component. Only when this deep understanding (or else, mastery) has been achieved, the student can proceed to a new learning topic. 
+
+```{r learningcurves, out.width = "500cm", out.height= "400cm", fig.cap="A learning curve shows the relationship between learning effort (time, experience, or attempts) and performance or mastery.", echo=FALSE, message=FALSE, warning=FALSE}
+knitr::include_graphics("./images/slidereferences/S41.pdf")
+```
+
 
 ## Categorization of Student Models
+In related literature [@pavlik2013tutoring], we identify five overarching categories of student models (see Lecture slide reference \@ref(fig:stmodelsclassification)):
+
+-    Programmed student models: Structured, often rule-based or algorithmic representations of how a student learns.
+-    Overlay student models (rule space, model tracing and constraint-based models): Mappings of what a student knows (or is estimated to know) based on a comparison with a domain expert model, which contains the complete set of knowledge or skills that the student should acquire.
+-    Knowledge space student models: Unlike overlay models, which assume that a student’s knowledge is simply a subset of expert knowledge, knowledge space models take into account dependencies between concepts—capturing which learning paths are possible or likely. These models represent all possible states of knowledge a learner can be in.
+-    Dialogue-based student models: Such models use natural language dialogue as the primary source of data for understanding learning, engagement, misconceptions, and cognitive states and to model learners.
+-    State and trait student models: They represent a dual approach to understanding and modeling learners by distinguishing between States (that is temporary, dynamic characteristics such as current mood, confusion, attention) and Traits (that is, stable, long-term characteristics such as, learning preferences, prior knowledge, personality).
+
+In the following sections we will focus on Programmed and Overlay student models.
+
+```{r stmodelsclassification, out.width = "500cm", out.height= "400cm", fig.cap="An overview of student models' classification based on [@pavlik2013tutoring]", echo=FALSE, message=FALSE, warning=FALSE}
+knitr::include_graphics("./images/slidereferences/S42.pdf")
+```
+
 ### Programmed Student Models
 In Chapter \@ref(its), we talked about Pressey's "teaching machine". The teaching machine was following the behaviorism paradigm of "drill and practice", that is, keep practicing a skill until you master it. The teaching machine did not allow students to move on to the next question, until they got the current one correctly. 
-Following, Skinner formulated the paradigm of linear programming instruction according to which the teaching machine aimed to provide a sequence of tasks that a student who had done their homework could complete succesfully without errors. This implies that the sequence would be appropriate for every student, leaving no room for personalization or adaptation. In order to address this issue, branched programming proposes the formulation of multiple solution paths for a task that a student can take when solving an exercise. In this way, some level of individualized instruction is offered while still maintaining the simplicity of execution. Example-tracing tutors are one of the most well-known implementations of programmed student models.
 
+Following, Skinner formulated the paradigm of linear programming (or, error free learning) instruction according to which the teaching machine aimed to provide a sequence of tasks that a student who had done their homework could complete succesfully without errors. According to linear programming, students move on to the next step only if they answer correctly. If they respond incorrectly, they are directed back to the previous step and must complete the current learning task before progressing further. The problem with this approach is that it assumes that a single sequence is optimal for all students and therefore, leaving no room for personalization or adaptation [@Dingliang_2024]. 
+
+In order to address this issue, branching (or intrinsic) programming [@crowder1963differences] proposes the formulation of multiple solution paths for a task that a student can take when solving an exercise. In this way, some level of individualized instruction is offered while still maintaining the simplicity of execution. Example-tracing tutors are one of the most well-known implementations of programmed student models (see Lecture slide reference \@ref(fig:programmedsm)).
+
+```{r programmedsm, out.width = "500cm", out.height= "400cm", fig.cap="Programmed student models", echo=FALSE, message=FALSE, warning=FALSE}
+knitr::include_graphics("./images/slidereferences/S421.pdf")
+```
 
 ### Overlay Student Models
 Student models that track student's knowledge as subset of the expert/system's knowledge of domain (domain model) are called Overlay Student Models. These models may be *perceived* annotated versions of the knowledge representations used by domain models that asssess learners' knowledge. Overlay student models track some pedagogically relevant measurement as a function of the overlay type (for example, skills, facts, or concepts) [@pavlik2013tutoring] and use some computational method to assess whether a student has learned the predefined skills, facts or concepts.
 
-### Item-Response Theory Models
+### Rule Space Theory Models
 The Item-Response Theory (IRT) (or else rule space student models) premise is to calculate the probability of a correct response to an item as a mathematical function of person and item parameters. In practice IRT aims to explain the relationship between latent traits (unobservable characteristics or attributes) and their manifestations (observed outcomes, responses or performance). To do so, one should establish a link between the properties of items on an instrument (this can be a knowledge questionnaire), learners' responding to the items of the questionnaire and the underlying trait being measured (that is, learning). IRT models typically use a structure called Q-matrix to represent the relationship between instrument items' and learners' responses.
 
-Three typical IRT models are the Additive Factors Model (AFM), the Performance Factors Model (PFM) and the Instructional Factors Model (IFM). Briefly:
+Three typical IRT models are the Additive Factors Model (AFM), the Performance Factors Model (PFM) and the Instructional Factors Model (IFM) (see Lecture slide reference \@ref(fig:irt)). Briefly:
 
 -    the Additive Factor Models (AFM): Use logistic regression to predict the probability that the student answers a question/item correctly. To make this prediction, the AFM uses the student's prior knowledge, the difficulty of the item, the learning rate of the student (that is, how fast the student learns) and the number of practicing opportunities [@cen2006learning];
 -    the Performance Factor Models (PFM): Same as the AFM but it differentiates opportunities based on correct and incorrect responses. That is, the prediction is made depending on student's prior knowledge, difficulty of the item, learning rate of the student and the number of correct and incorrect prior opportunities [@pavlik2009performance];
 -    the Instructional Factor Models (IFM): Same as the PFM but this time the model takes into account the "tells". that is, how many times the tutor gave the student the correct answer or additional help [@chi2011instructional].
 
-
+```{r irt, out.width = "500cm", out.height= "400cm", fig.cap="Programmed student models", echo=FALSE, message=FALSE, warning=FALSE}
+knitr::include_graphics("./images/slidereferences/S42irt.pdf")
+```
 ### Model-tracing Models
 Model-tracing models operational principle is to encode the domain model (expert solution) as a set of production rules and compare the student's actions to the domain model. In this way, the tutor tries to understand student actions. If the student's action is the same as the domain model, then everything is great! If the student's action match to some extent then the tutor will follow up with alternative questions to ensure learning. If the student's action does not match with the domain model, then the tutor is not able to understand the error. The tutor will continue asking the question until the student's response matches to the domain model.
 
-One of the most well-know modeling approaches for implementing model-tracing models is Bayesian Knowledge Tracing (BKT). BKT is typically used to track students' progress from one problem to the next relative to production rules practically mapping students' skills either as learned or unlearned. BKT predicts whether a student has learned a skill based on four probabilities [@corbett1994knowledge]: 
+One of the most well-know modeling approaches for implementing model-tracing models is Bayesian Knowledge Tracing (BKT) (see Lecture slide reference \@ref(fig:bkt)). BKT is typically used to track students' progress from one problem to the next relative to production rules practically mapping students' skills either as learned or unlearned. BKT predicts whether a student has learned a skill based on four probabilities [@corbett1994knowledge]: 
 
 -   P(known): the probability that the student already knew a skill.
 -   P(will learn): the probability that the student will learn a skill on the next practice opportunity.
 -   P(slip): the probability that the student will answer incorrectly despite knowing a skill.
 -   P(guess): the probability that the student will answer correctly despite not knowing a skill.
 
+```{r bkt, out.width = "500cm", out.height= "400cm", fig.cap="Programmed student models", echo=FALSE, message=FALSE, warning=FALSE}
+knitr::include_graphics("./images/slidereferences/S422bkt.pdf")
+```
 ### Constraint-based Models
 This category of models aims to teach the main learning objective (or else, domain principle) to the student without tracing or addressing potential misconceptions. To do so, the domain knowledge is represented as a set of constraints. Each constraint is formulated as a declarative statement consisting of a relevance condition and a satisfaction condition.  
 
@@ -79,18 +120,49 @@ the oil) to the student, rather than having to identify the exact misconception 
 
 
 ## Predicted Learning Curve
-To operationalize mastery learning and learning curves in the context of overlay student models and intelligent tutoring systems, the predicted learning curve is used instead since it is easier to calucate but also much smoother. To compute the predicted learning curve, typically a performance prediction student model (such as an item-response theory (IRT) model) is used. This model predicts how a student will perform for each skill on each learning opportunity. The predicted learning curve practically shows the average predicted error of a skill (y-axis) over each of the learning opportunities (x-axis) (see Figure \@ref(fig:predictedlearningcurve)). 
+To operationalize mastery learning in the context of overlay student models and intelligent tutoring systems, the predicted learning curve is used instead since it is easier to calucate but also much smoother (see Lecture slide reference \@ref(fig:plc)). To compute the predicted learning curve, typically a performance prediction student model (such as an item-response theory (IRT) model) is used. The model predicts how a student will perform for each skill on each learning opportunity. The predicted learning curve practically shows the average predicted error of a skill (y-axis) over each of the learning opportunities (x-axis) (see Figure \@ref(fig:predictedlearningcurve)).
+
+>The empirical learning curve shows a general idea of how a student is doing over time, but the predicted curves give a more accurate guess of how well they’ll do at any specific point.
 
 Precicted learning curves may reveal the following [@cen2007over]: 
 1.    How much practice a student needs to master a skill; Ideally, a predicted learning curve should start high and end high (why?)
 2.    What is the optimal set of skills to match the learners' needs; as before, a predicted learning curve should start high and end high (why?)
 
-```{r predictedlearningcurve, out.width="10cm", fig.cap="The predicted learning curve shows a precise prediction of students' success rate at each learning opportunity", echo=FALSE, message=FALSE, warning=FALSE}
+```{r predictedlearningcurve, out.width="500cm", fig.cap="The predicted learning curve shows a precise prediction of students' success rate at each learning opportunity (a predicted learning curve from [Christopher McLellan](https://chrismaclellan.com/blog/modeling-student-learning-in-python)", echo=FALSE, message=FALSE, warning=FALSE}
 knitr::include_graphics("./images/predictedlearningcurve.png")
 ```
 
+How to use the predicted learning curves [@cen2007over]? One way to use them is to measure how much practice a student needs to invest in order to master a skill. A learning curve that starts high and ends high, would not be optimal for mastery (can you think why?) Same also for a learning curve that starts low and ends low with severl learning opportunities. 
 
-## Questions for Chapter \@ref(studentmodels)
+Another way to use predicted learning curves is identify the optimal skillset for matching students' needs. 
+
+>What would an ideal learning curve look like? 
+
+```{r plc, out.width = "500cm", out.height= "400cm", fig.cap="To operationalize mastery learning in the context of overlay student models and intelligent tutoring systems, the predicted learning curve is used", echo=FALSE, message=FALSE, warning=FALSE}
+knitr::include_graphics("./images/slidereferences/S4.pdf")
+```
+
+
+## Training a Machine Learning Student Model
+
+For the implementation of ITS student models, we typically use *machine learning*, a branch of artificial intelligence (AI) algorithms that allow computers to learn patterns from data and make predictions or decisions without being explicitly programmed for each specific task (see Lecture slide reference \@ref(fig:mlsm)). To do so, one would typically follow a step-by-step process:
+
+a)  Define what to model: Typically, student models focus on modeling cognitive aspects such as knowledge, skills or learning behaviours. However, there are also modeling approaches that focus on metacognitive (for example, reflection) or affective (such as boredom or frustration) aspects.
+
+b)  Collect/create and structuring thetraining data: Collecting, creating or retrieving representative data is fundamental for training machine lerning student models. Such datasets should document the interaction between students and the intelligent learning environment and they usually contain information regarding: Student unique identifiers, knowledge components or skills, problem opportunities, or attempts; performance per opportunity (correct/incorrect); response time, number of requested hints and sequences of actions.
+
+c)  Choose a Modeling Approach: To implement the student model, the next step would involve choosing the appropriate machine-learning algorithm. The choice of algorithm may depend on several criteria, such as the type of "problem" we try to address (for example, prediciton, classification or clustering), the nature of data (in terms of size, quality and type), and practical or contextual constraints (for example, computational resources, need for accuracy or interpretability, requirements regarding scalability). Common types of student models are Bayesian models that estimate probabilities of knowing skills (for example, Bayesian Knowledge Tracing, BKT); Neural models such as Deep Knowledge Tracing (DKT) that aim to capture complex patterns in learning; Matrix factorization models, such as AFM, PFM, IFM, that infer latent knowledge states from performance; and rule-based models (such as constraint-based models) that use a predefined logic to update knowledge states.
+
+d) Train the Model: To that end, one would typically split the available data into training and testing (validation) subsets using some rule of thumb to determine the size of the subset, such as the [Pareto principle](https://en.wikipedia.org/wiki/Pareto_principle) (80/20 split between training and testing data). Then, the training of the model on the training dataset would be carried out with the help of an ML library, such a Scikit-learn.
+
+e) Evaluate the Model: To conclude the process, an evaluation of the trained model is necessary to ensure performance, effectiveness and efficiency. The evaluation criteria and metrics that could be used vary depending on the purpose of the model and its implementation. Among others, the most commonly met metrics used to evaluate machine learning student models are: the Area Under the Curve (AUC), Accuracy, and Root Mean Square Error (RMSE).
+
+During the course, four student model implementations in Python were discussed: a) the [AFM](https://github.com/COLAPS-Research/ILE-Course/blob/main/ILE-2025/student_models/AFM.ipynb); b) the [PFM](https://github.com/COLAPS-Research/ILE-Course/blob/main/ILE-2025/student_models/PFM.ipynb); c) the [IFM](https://github.com/COLAPS-Research/ILE-Course/blob/main/ILE-2025/student_models/IFM.ipynb); and d) the [BKT](https://github.com/COLAPS-Research/ILE-Course/blob/main/ILE-2025/student_models/BKT.ipynb).
+
+```{r mlsm, out.width = "500cm", out.height= "400cm", fig.cap="For the implementation of ITS student models, we typically use *machine learning*, a branch of artificial intelligence (AI) algorithms that allow computers to learn patterns from data and make predictions or decisions without being explicitly programmed for each specific task", echo=FALSE, message=FALSE, warning=FALSE}
+knitr::include_graphics("./images/slidereferences/S423.pdf")
+```
+## Questions for Chapter 4
 
 1.    "Student models": Provide a definition, purpose, and examples.
 2.    What are the basic modeling parameters for Bayesian Knowledge Tracing (BKT)?
