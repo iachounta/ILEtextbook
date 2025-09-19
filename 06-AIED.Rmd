@@ -1,7 +1,7 @@
 # Artificial Intelligence in Education {#aied}
 
 ## What is Intelligence?
-"Intelligence" is a complex construct with no clear concise definition (see Lecture slide reference \@ref(fig:intelligence)). Instead "*there seem to be almost as many definitions of intelligence as there were experts asked to define it.*" [@legg2007collection]. However, going through various definitions from multiple disciplines and domains, make it evident that learning, sense-making and ability to adapt are integral parts of intelligence. Other attempts to define intelligence include the capacity to aquire and apply knowledge, the capacity to solve new problems the ability of a system to act appropriate in uncertain environments. 
+"Intelligence" is a complex construct with no clear concise definition (see Lecture slide reference \@ref(fig:intelligence)). Instead "*there seem to be almost as many definitions of intelligence as there were experts asked to define it.*" [@legg2007collection]. However, going through various definitions from multiple disciplines and domains, make it evident that learning, sense-making and ability to adapt are integral parts of intelligence. Other attempts to define intelligence include the capacity to acquire and apply knowledge, the capacity to solve new problems the ability of a system to act appropriate in uncertain environments. 
 
 ```{r intelligence, out.width = "500cm", out.height= "400cm", fig.cap="Intelligence is a complex construct with no clear concise definition", echo=FALSE, message=FALSE, warning=FALSE}
 knitr::include_graphics("./images/slidereferences/S61.pdf")
@@ -45,7 +45,7 @@ AIED is exploring the use of AI as a means to support teaching and learning (see
 
 -   the use of AI to support learners directly (learner-supporting AI) AI involving tools such as Intelligent Tutoring Systems, chatbots, and AI to support learners with disabilities. It does not aim to replace teachers but to act supplementary. 
 -   the use of AI to support teachers directly (teacher-supporting AI) with tasks such as automatic assessment, and retrieving or smart curation of learning materials. Main applcation cases involve teacher-facing dashboards that display information about students, recommender systems that propose materials for teachers to be used in the classroom, tools for grading essays or reports and systems that help teachers with drafting lesson plans.
--   the use of AI to support education institutions (institution-supporting AI) with tasks such such as admissions, timetabling, communication and learning management.
+-   the use of AI to support education institutions (institution-supporting AI) with tasks such as admissions, timetabling, communication and learning management.
 
 ```{r aiedpremises, out.width = "500cm", out.height= "400cm", fig.cap="AIED is exploring the use of AI as a means to support teaching and learning", echo=FALSE, message=FALSE, warning=FALSE}
 knitr::include_graphics("./images/slidereferences/S65.pdf")
@@ -73,7 +73,7 @@ There are numerous applications involving the use of AI in education (see Lectur
 
 -   Interactive and immersive learning: AI technologies like virtual reality (VR), augmented reality (AR), and simulation can create engaging, hands-on educational experiences. These environments allow learners to explore complex concepts, practice skills, and solve problems in dynamic, realistic settings that boost understanding and retention. Examples: To create virtual labs, educational games, and other interactive learning tools.
 
--   Predictive analytics: Predictive analytics in education uses AI to analyze student data and forecast future outcomes, such as academic performance, dropout risk, or learning needs. This enables teachers to intervene early, personalize support, and make data-informed decisions to improve student success and institutional planning. Examples: To predict learning outcomes and identify at-risk studentsl; To support early interventions and improve student success.
+-   Predictive analytics: Predictive analytics in education uses AI to analyze student data and forecast future outcomes, such as academic performance, dropout risk, or learning needs. This enables teachers to intervene early, personalize support, and make data-informed decisions to improve student success and institutional planning. Examples: To predict learning outcomes and identify at-risk students; To support early interventions and improve student success.
 
 
 
@@ -134,9 +134,9 @@ Accountability refers to the fact or condition of taking responsible for ones ac
 
 Transparency and accountability are extremely difficult to address (see Lecture slide reference \@ref(fig:fate)), mainly due to three reasons:
 
--   Intentional Secrecy: Intentionally not revealing information that is hidden, for example, behind  a business model or for reasons of natianal secuity;
+-   Intentional Secrecy: Intentionally not revealing information that is hidden, for example, behind  a business model or for reasons of national security;
 -   Technical Illiteracy: People do not have the background knowledge and expertise to understand the language that AI developers use when communicating information for purposes of transparency and accountability;
--   Complexity of Infrastructure: AI algorithms may be difficult -or even- impossible to reverse engineer or to fully explain how and why the make specific decisions.
+-   Complexity of Infrastructure: AI algorithms may be difficult -or even- impossible to reverse engineer or to fully explain how and why they make specific decisions.
 
 However, it is imperative - before deploying AI algorithms - to establish how they were conceived, with what intent, who sanctioned their implementation and who should be held responsible if they fail.
 
@@ -146,7 +146,7 @@ knitr::include_graphics("./images/slidereferences/S68.pdf")
 
 
 ### Ethics and AIED
-Ethics can be understood as the moral principles that govern a person, a group of humans or extending to society (see Lecture slide reference \@ref(fig:ethics)). Ethical AI refers to the well-defined ethical guidelines regarding human values, such as human rights, non-discrimination, and privacy that AI systems should adhlere to.
+Ethics can be understood as the moral principles that govern a person, a group of humans or extending to society (see Lecture slide reference \@ref(fig:ethics)). Ethical AI refers to the well-defined ethical guidelines regarding human values, such as human rights, non-discrimination, and privacy that AI systems should adhere to.
 
 Ethics for AIED, in particular, reflect the fundamental principles that AIED systems should respect and integrate by design. Among others, it is critical that AIED systems do not discriminate learners based on their background or characteristics, they respect learners' autonomy and agency, AIED systems should be transparent in terms of how they are implemented and how they make decisions while their decisions should be grounded on pedagogical reasoning, and they should promote societal and environmental well being.
 

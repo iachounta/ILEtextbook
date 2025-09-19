@@ -21,7 +21,7 @@ An old saying states that "practice makes better" and another one says that "rep
 However, one can identify several types of curves that can reflect aspects of learning, such as:
 
 - A *steep learning curve* suggests that the learner achieves a rapid increase in skill level over a short time. In everyday life, people typically use the term to indicate difficulty to learn. However, one should keep in mind that the curve's steepness reflects the rate of learning, and not necessarily the difficulty.
-- A *shallow learning curve* indicates that progress is slow and, thereforem learning takes more time or effort. In that case, mastery is achieved gradually.
+- A *shallow learning curve* indicates that progress is slow and, therefore learning takes more time or effort. In that case, mastery is achieved gradually.
 - An *S-Curve (Sigmoid)* is the most typical curve in skill acquisition. Typically, learning starts with slow progress, speeds up as the learner gains experience, and plateaus as mastery is approached.
 
 
@@ -75,7 +75,7 @@ knitr::include_graphics("./images/slidereferences/S421.pdf")
 ```
 
 ### Overlay Student Models
-Student models that track student's knowledge as subset of the expert/system's knowledge of domain (domain model) are called Overlay Student Models. These models may be *perceived* annotated versions of the knowledge representations used by domain models that asssess learners' knowledge. Overlay student models track some pedagogically relevant measurement as a function of the overlay type (for example, skills, facts, or concepts) [@pavlik2013tutoring] and use some computational method to assess whether a student has learned the predefined skills, facts or concepts.
+Student models that track student's knowledge as subset of the expert/system's knowledge of domain (domain model) are called Overlay Student Models. These models may be *perceived* annotated versions of the knowledge representations used by domain models that assess learners' knowledge. Overlay student models track some pedagogically relevant measurement as a function of the overlay type (for example, skills, facts, or concepts) [@pavlik2013tutoring] and use some computational method to assess whether a student has learned the predefined skills, facts or concepts.
 
 ### Rule Space Theory Models
 The Item-Response Theory (IRT) (or else rule space student models) premise is to calculate the probability of a correct response to an item as a mathematical function of person and item parameters. In practice IRT aims to explain the relationship between latent traits (unobservable characteristics or attributes) and their manifestations (observed outcomes, responses or performance). To do so, one should establish a link between the properties of items on an instrument (this can be a knowledge questionnaire), learners' responding to the items of the questionnaire and the underlying trait being measured (that is, learning). IRT models typically use a structure called Q-matrix to represent the relationship between instrument items' and learners' responses.
@@ -90,7 +90,7 @@ Three typical IRT models are the Additive Factors Model (AFM), the Performance F
 knitr::include_graphics("./images/slidereferences/S42irt.pdf")
 ```
 ### Model-tracing Models
-Model-tracing models operational principle is to encode the domain model (expert solution) as a set of production rules and compare the student's actions to the domain model. In this way, the tutor tries to understand student actions. If the student's action is the same as the domain model, then everything is great! If the student's action match to some extent then the tutor will follow up with alternative questions to ensure learning. If the student's action does not match with the domain model, then the tutor is not able to understand the error. The tutor will continue asking the question until the student's response matches to the domain model.
+Model-tracing models operational principle is to encode the domain model (expert solution) as a set of production rules and compare the student's actions to the domain model. In this way, the tutor tries to understand student actions. If the student's action is the same as the domain model, then everything is great! If the student's action matches to some extent then the tutor will follow up with alternative questions to ensure learning. If the student's action does not match with the domain model, then the tutor is not able to understand the error. The tutor will continue asking the question until the student's response matches to the domain model.
 
 One of the most well-know modeling approaches for implementing model-tracing models is Bayesian Knowledge Tracing (BKT) (see Lecture slide reference \@ref(fig:bkt)). BKT is typically used to track students' progress from one problem to the next relative to production rules practically mapping students' skills either as learned or unlearned. BKT predicts whether a student has learned a skill based on four probabilities [@corbett1994knowledge]: 
 
@@ -132,7 +132,7 @@ Precicted learning curves may reveal the following [@cen2007over]:
 knitr::include_graphics("./images/predictedlearningcurve.png")
 ```
 
-How to use the predicted learning curves [@cen2007over]? One way to use them is to measure how much practice a student needs to invest in order to master a skill. A learning curve that starts high and ends high, would not be optimal for mastery (can you think why?) Same also for a learning curve that starts low and ends low with severl learning opportunities. 
+How to use the predicted learning curves [@cen2007over]? One way to use them is to measure how much practice a student needs to invest in order to master a skill. A learning curve that starts high and ends high, would not be optimal for mastery (can you think why?) Same also for a learning curve that starts low and ends low with several learning opportunities. 
 
 Another way to use predicted learning curves is identify the optimal skillset for matching students' needs. 
 
@@ -149,7 +149,7 @@ For the implementation of ITS student models, we typically use *machine learning
 
 a)  Define what to model: Typically, student models focus on modeling cognitive aspects such as knowledge, skills or learning behaviours. However, there are also modeling approaches that focus on metacognitive (for example, reflection) or affective (such as boredom or frustration) aspects.
 
-b)  Collect/create and structuring thetraining data: Collecting, creating or retrieving representative data is fundamental for training machine lerning student models. Such datasets should document the interaction between students and the intelligent learning environment and they usually contain information regarding: Student unique identifiers, knowledge components or skills, problem opportunities, or attempts; performance per opportunity (correct/incorrect); response time, number of requested hints and sequences of actions.
+b)  Collect/create and structuring the training data: Collecting, creating or retrieving representative data is fundamental for training machine learning student models. Such datasets should document the interaction between students and the intelligent learning environment and they usually contain information regarding: Student unique identifiers, knowledge components or skills, problem opportunities, or attempts; performance per opportunity (correct/incorrect); response time, number of requested hints and sequences of actions.
 
 c)  Choose a Modeling Approach: To implement the student model, the next step would involve choosing the appropriate machine-learning algorithm. The choice of algorithm may depend on several criteria, such as the type of "problem" we try to address (for example, prediciton, classification or clustering), the nature of data (in terms of size, quality and type), and practical or contextual constraints (for example, computational resources, need for accuracy or interpretability, requirements regarding scalability). Common types of student models are Bayesian models that estimate probabilities of knowing skills (for example, Bayesian Knowledge Tracing, BKT); Neural models such as Deep Knowledge Tracing (DKT) that aim to capture complex patterns in learning; Matrix factorization models, such as AFM, PFM, IFM, that infer latent knowledge states from performance; and rule-based models (such as constraint-based models) that use a predefined logic to update knowledge states.
 

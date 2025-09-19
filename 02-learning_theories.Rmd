@@ -5,24 +5,24 @@ output:
 ---
 # Learning Theories and Technologies {#learningtheories}
 ## How do people learn?
-Theories of learning (or, learning theories) aim to describe how people **learn**. According to [@gross2012psychology], learning can be described as the process of acquiring new understanding, knowledge, behaviors, skills, values, attitudes, and preferences. Once we have established a basic understanding of how people learn, then we can move forward to explain why certain interventions work better than others and to develop strategies for enhancing learning. That is, support people to learn **more**, **faster**, or **easier**.
+Theories of learning (or, learning theories) aim to describe how people **learn**. According to [@gross2012psychology], learning can be described as the process of acquiring new understanding, knowledge, behaviours, skills, values, attitudes, and preferences. Once we have established a basic understanding of how people learn, then we can move forward to explain why certain interventions work better than others and to develop strategies for enhancing learning. That is, support people to learn **more**, **faster**, or **easier**.
 
 For the purpose of this lecture, we will go briefly over four major learning theories: a) behaviourism, b) cognitivism, c) constructivism, and d) social constructivism (see Lecture slide reference \@ref(fig:learninghappens)).
 ```{r learninghappens, out.width = "500cm", out.height= "400cm", fig.cap="Lecture slide reference: How Learning Happens", echo=FALSE, message=FALSE, warning=FALSE}
 knitr::include_graphics("./images/slidereferences/S2.1.pdf")
 ```
 
-### Behaviourism{#behaviorism}
-Behaviourists (for example, [Ivan Pavlov](https://en.wikipedia.org/wiki/Ivan_Pavlov) and [B. F. Skinner](https://en.wikipedia.org/wiki/B._F._Skinner)) argued that the brain is a **black box**: one cannot document or study what's going inside the brain, but we can only gain insights about the brain's processes by observing the **subject's** behaviour (see Lecture slide reference \@ref(fig:behaviourism)). According to behaviourists, behaviour is the result of stimulus–response and, as such, behaviourism is primarily concerned with observable behavior. Here, we use the word **subject** because behaviourists did not limit their work in studing humans, but also animals.
+### Behaviourism{#behaviourism}
+Behaviourists (for example, [Ivan Pavlov](https://en.wikipedia.org/wiki/Ivan_Pavlov) and [B. F. Skinner](https://en.wikipedia.org/wiki/B._F._Skinner)) argued that the brain is a **black box**: one cannot document or study what's going inside the brain, but we can only gain insights about the brain's processes by observing the **subject's** behaviour (see Lecture slide reference \@ref(fig:behaviourism)). According to behaviourists, behaviour is the result of stimulus–response and, as such, behaviourism is primarily concerned with observable behaviour. Here, we use the word **subject** because behaviourists did not limit their work in studing humans, but also animals.
 
 For example, Pavlov is famous for his experiments on dogs to establish [classical conditioning](https://en.wikipedia.org/wiki/Classical_conditioning#:~:text=Pavlov%20called%20the%20dogs'%20anticipatory,in%20response%20to%20the%20stimulus.): Every time he was feeding the dog, he would ring a bell and the dog salivated at the sight of food. After some time, Pavlov removed the reward (food) from the experiment and he was only ringing the bell. What he saw was that the dogs would start salivating when he rang the bell even when food was not present. In Pavlov's experiment of classical conditioning, or learning through association, two stimuli (ringing the bell and giving food) are linked together to produce a new learned response in a subject (salivating). 
 
-Taking it a step further, B. F. Skinner studied how behaviour is influened by its consequences ([operant conditioning](https://en.wikipedia.org/wiki/Operant_conditioning)). The rough idea behind operant conditioning is that behavior that is rewarded (either via positive or negative reinforcement) will most likely be repeated. On the contrary, behavior that is punished will occur less.
+Taking it a step further, B. F. Skinner studied how behaviour is influened by its consequences ([operant conditioning](https://en.wikipedia.org/wiki/Operant_conditioning)). The rough idea behind operant conditioning is that behaviour that is rewarded (either via positive or negative reinforcement) will most likely be repeated. On the contrary, behaviour that is punished will occur less.
 By positive reinforcement, we mean strengthening a behaviour by providing rewards. For example, when we reward a child who has finished their homework by giving them cookies.
 By negative reinforcement, we mean strengthening a behaviour by terminating an unpleasant state. For example, when we reward a child who has finished their homework by taking away the task of washing the dishes.
 By punishment, we practically mean the opposite of reinforcement. Punishment indeed aims to weaken or eliminate a behaviour. For example, when we punish a child who has NOT finished their homework by not allowing them to go out and play with friends.
 
-```{r behaviourism, out.width = "500cm", out.height= "400cm", fig.cap="Lecture slide reference: Behaviour is the result of stimulus–response and, as such, behaviourism is primarily concerned with observable behavior", echo=FALSE, message=FALSE, warning=FALSE}
+```{r behaviourism, out.width = "500cm", out.height= "400cm", fig.cap="Lecture slide reference: Behaviour is the result of stimulus–response and, as such, behaviourism is primarily concerned with observable behaviour", echo=FALSE, message=FALSE, warning=FALSE}
 knitr::include_graphics("./images/slidereferences/S2.1.1.pdf")
 ```
 ### Constructivism
@@ -39,7 +39,7 @@ Piaget also proposed that the cognitive development of humans involves 4 stages 
 *   Concrete operational (7 years - 11years): thinking logical about concrete event
 *   Formal operational (12 years - onwards): abstract, hypothetical thinking, systematic deductive reasoning, interest in issues
 
-The stages cannot switch, and they always take place int the same, set order. No phase can be skipped. Each Stage is based on the previous one, an expansion of the previous one.
+The stages cannot switch, and they always take place in the same, set order. No phase can be skipped. Each Stage is based on the previous one, an expansion of the previous one.
 
 ```{r piagetstages, out.width = "500cm", fig.cap="Piaget's four stages of cognitive development", echo=FALSE, message=FALSE, warning=FALSE}
 knitr::include_graphics("./images/piaget-stages.png")
@@ -71,7 +71,7 @@ knitr::include_graphics("./images/zpd.jpg")
 knitr::include_graphics("./images/slidereferences/S2.1.3.pdf")
 ```
 ### Cognitivism
-Contrary to the behaviourists, cognitivists argued that observable behaviors (see \@ref(behaviorism)) are not sufficient to describe learning because the internal thought processes are also part of learning. On top of that, cognitivists posit that one can tell what happens in the human brain (see Lecture slide reference \@ref(fig:cognitivism))!
+Contrary to the behaviourists, cognitivists argued that observable behaviours (see \@ref(behaviourism)) are not sufficient to describe learning because the internal thought processes are also part of learning. On top of that, cognitivists posit that one can tell what happens in the human brain (see Lecture slide reference \@ref(fig:cognitivism))!
 
 In short, cognitivism is a learning theory that focuses on how information is received, organized, stored and retrieved by the mind. It uses the mind as an information processor. Or else, the human brain can be represented as a computer. Learners are actively involved in the way they process information. If we wants to improve and promote learning, then we should focus on developing knowledge, memory, thinking, and problem solving skills. Knowledge is viewed as symbolic mental constructs, or **schemata** (or else, representations). When learners' schemata change, learning takes place.
 
@@ -82,7 +82,7 @@ knitr::include_graphics("./images/multistoremodel.png")
 ```
 Regarding the capacity of human memory, Sweller [@sweller1994cognitive] discussed the Cognitive Load Theory and explained how limitations of human memory can have a negative impact on learning. Specifically, Sweller argued that our working memory can hold a small amount of information at one time. Therefore, teaching should aim at avoiding overloading working memory if we want to support learning.
 
-[John Andrerson](https://en.wikipedia.org/wiki/John_Robert_Anderson_(psychologist)), a Canadian-born and US-based psychologist, delivered one of the most well-known cognitive architecture (theory and computational instantiation of the structure of the human mind), ACT-R, that is used today by many modern Intelligent Tutoring Systems [@anderson2013architecture]. The key point that we keep from ACT-R is that human memory can be mapped into two parts:
+[John Anderson](https://en.wikipedia.org/wiki/John_Robert_Anderson_(psychologist)), a Canadian-born and US-based psychologist, delivered one of the most well-known cognitive architecture (theory and computational instantiation of the structure of the human mind), ACT-R, that is used today by many modern Intelligent Tutoring Systems [@anderson2013architecture]. The key point that we keep from ACT-R is that human memory can be mapped into two parts:
 
 -   Declarative Memory: Here, humans store factual information, for example Paris is the capital of France.
 -   Procedural Memory: Here, humans store information about procedures (What do I need to do to turn on the light?)
@@ -119,7 +119,7 @@ Another classification scheme that focuses on educational technologies is the Me
 ## Educational Technologies and Learning Theories
 Learning Theories are reflected in the design and implementation of Educational Technologies. Here, we provide a few examples (see Lecture slide reference \@ref(fig:edtechexamples)):
 
--   Educational platforms that implement Game and Gamification elements, such as prizes and badges, are following the principles of Operand Conditioning (Behaviorism).
+-   Educational platforms that implement Game and Gamification elements, such as prizes and badges, are following the principles of Operand Conditioning (Behaviourism).
 -   Similarly, classroom management tools that operate on the principle of positive and negative reinforcement.
 -   Intelligent Tutoring Systems that adapt content and instruction based on a knowledge representation are designed on the principles of Cognitivism.
 -   Learning Management Systems and tools for authoring learning content that present information in various formats(slides, videos, text) often follow the principles of the cognitive theory of multimedia learning.
@@ -142,7 +142,7 @@ knitr::include_graphics("./images/slidereferences/S2.1.6.pdf")
 ```
 ## Questions for Chapter 2
 1.    The quadratic model of time and space is a popular classification scheme for categorizing educational technology. Please describe and explain the model and provide examples for the four areas of the quadrant. 
-2.    What is the difference between behaviorism and cognitivism?
+2.    What is the difference between behaviourism and cognitivism?
 3.    Please explain the difference between constructivism and social constructivism.
 4.    Name a learning theory that is fundamental for designing intelligent learning environments. Give examples
 5.    How can we define "Intelligent Learning Environments"?
